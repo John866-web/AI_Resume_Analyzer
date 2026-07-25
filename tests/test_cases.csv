@@ -1,0 +1,4 @@
+﻿Resume,Expected_Top_Role,Actual_Top_Role,Result,Comments
+resume1.pdf,Data Analyst,Data Analyst,Pass,Skills matched correctly
+resume2.pdf,Machine Learning Engineer,Machine Learning Engineer,Pass,ML skills detected
+resume3.docx,Python Developer,Python Developer,Pass,Python skills detected
