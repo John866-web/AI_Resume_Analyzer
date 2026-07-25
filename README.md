@@ -53,7 +53,7 @@ The AI Resume Analyzer is a Streamlit-based application that analyzes resumes (P
 
 ## ✅ Skills Detected
 
-![Skills]<img width="455" height="508" alt="04_Resume1_Skills" src="https://github.com/user-attachments/assets/c4e7073b-8c1f-48b9-b1a3-bcb9948b9116" />
+![Skills Detected]<img width="455" height="508" alt="04_Resume1_Skills" src="https://github.com/user-attachments/assets/c4e7073b-8c1f-48b9-b1a3-bcb9948b9116" />
 
 ---
 
@@ -80,14 +80,14 @@ The AI Resume Analyzer is a Streamlit-based application that analyzes resumes (P
 
 ## 📚 Learning Roadmap
 
-![Roadmap]<img width="476" height="516" alt="10_Resume3_Skills" src="https://github.com/user-attachments/assets/b001d4b3-4999-463f-bf2e-a225b9870a2d" />
+![Learning Roadmap]<img width="476" height="516" alt="10_Resume3_Skills" src="https://github.com/user-attachments/assets/b001d4b3-4999-463f-bf2e-a225b9870a2d" />
 
 
 ---
 
 ## Learning Roadmap
 
-![Roadmap]<img width="420" height="495" alt="07_Resume2_Skills" src="https://github.com/user-attachments/assets/1425c8b4-69e7-4c91-aed8-1f5bc06d4ce0" />
+![Learning Roadmap]<img width="420" height="495" alt="07_Resume2_Skills" src="https://github.com/user-attachments/assets/1425c8b4-69e7-4c91-aed8-1f5bc06d4ce0" />
 
 
 
