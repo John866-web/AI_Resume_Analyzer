@@ -6,6 +6,14 @@ The AI Resume Analyzer is a Streamlit-based application that analyzes resumes (P
 
 ---
 
+
+## 🌐 Live Demo
+
+https://airesumeanalyzer-wtc9svgcfcvkiuqjlaczev.streamlit.app/
+
+---
+
+
 ## 🚀 Features
 
 - Resume Upload (PDF & DOCX)
